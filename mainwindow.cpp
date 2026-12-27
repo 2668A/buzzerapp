@@ -18,7 +18,7 @@
 #include <QTextCursor>
 #include <QMessageBox>
 
-
+ 
 asio::io_context io;
 asio::serial_port port(io);
 std::ifstream file("questions.txt");
