@@ -348,13 +348,29 @@
   </widget>
   <widget class="QMenuBar" name="menubar">
    <widget class="QMenu" name="menuMATHCOUNTS_SIMULATOR_DASHBOARd">
-    <property name="title">
-     <string>MATHCOUNTS SIMULATOR DASHBOARD</string>
+    <property name="font">
+     <font>
+      <pointsize>14</pointsize>
+     </font>
     </property>
+    <property name="title">
+     <string>Mathcounts Simulator Dashboard</string>
+    </property>
+    <addaction name="actionMathcounts_Simulator_Dashboard"/>
    </widget>
    <addaction name="menuMATHCOUNTS_SIMULATOR_DASHBOARd"/>
   </widget>
   <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionMathcounts_Simulator_Dashboard">
+   <property name="text">
+    <string>Mathcounts Simulator Dashboard</string>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>18</pointsize>
+    </font>
+   </property>
+  </action>
  </widget>
  <resources/>
  <connections/>
